@@ -24,6 +24,6 @@ Psychometric testing provides a good, complete picture of candidates-they provid
 Another advantage is that they can be slotted at any time during the process of recruitment. Based on nature and size of the company, the tests can be used right at the start of hiring or at various allotted times in the process.
 •	They measure abilities and skills and not just  education 
 Many companies place importance onthe educational background of candidates, and also, their job experience as per their resumes. While such factors are valuable to a particular degree, psychometric tests can bridge the gap because academic achievements will not give you a comprehensive picture about the capability of candidates in actual arena of work.
-[Mettl psychometric test](https://mettl.com/psychometric-tests/)
+
 These are some of the reasons that coax the companies to use psychometric tests during hiring.
 
